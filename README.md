@@ -12,7 +12,7 @@ The application uses React components and the Context API to organize and manage
 <img width="1892" height="857" alt="Screenshot 2026-12-06 231246" src="https://github.com/user-attachments/assets/edce30a0-c3a0-41b8-811f-7793bafa85ff" />
 
 ## 📸 Preview
-https://github.com/user-attachments/assets/a2141db2-6b08-4500-a30b-a254ddf7ffe7
+https://github.com/user-attachments/assets/25afc318-0b85-4d54-b58b-e69d3335dac6
 
 ## ✨ Features
 
