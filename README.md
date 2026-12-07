@@ -8,6 +8,12 @@ MovieList is a frontend web application that allows users to discover popular mo
 
 The application uses React components and the Context API to organize and manage application state. React Router handles navigation between the home page and favorites page, while the TMDB API provides movie data.
 
+## 📸 Screenshots
+
+### Favorites Page
+
+![MovieList Favorites Page](screenshots/favorites.png)
+
 ## ✨ Features
 
 - Browse popular movies using the TMDB API
